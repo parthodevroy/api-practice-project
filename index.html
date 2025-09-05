@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>english janala vocabulary best platform</title>
+
+    <!-- daisy ui cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<!-- font awsome cdn -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+ crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link rel="stylesheet" href="./style.css">
+
+
+</head>
+<body>
+
+    <header >
+        <div class="flex justify-between p-8 w-full h-20 p-8 bg-slate-300">
+           <div class="flex">
+                 <h1 class="font-bold text-2xl">English</h1>
+                <img class="size-10 items-center pb-2" src="./assets/logo.png" alt="" srcset="">
+                <h1 class="font-semibold">জানালা
+            </h1>
+
+            </div>
+            <div class="flex space-x-5">
+                <h1 class="border-2 border-indigo-500 text-indigo-500 w-20 h-7 "><i class="fa-solid fa-clipboard-question"></i>FAQ</h1>
+                <h1 class="border-2 border-indigo-500 text-indigo-500 w-20 h-7 "><i class="fa-brands fa-leanpub"></i>learn</h1>
+                <h1 class="border-2 border-indigo-500 text-indigo-500 w-20 h-7 "><i class="fa-solid fa-right-from-bracket"></i>logout</h1>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div> <h2 class="text-4xl text-center text-indigo-400">let,s learn vocabulary</h2></div>
+        <div id="buttoncontainer" class="flex justify-center p-6 space-x-4">
+            </div>
+</section>
+<section id="loadlesson" class="w-[1400px] grid grid-cols-3 p-4  space-y-4 h-full  bg-slate-200 mx-auto">
+    <div class="grid-cols-1 text-center col-span-3">
+        <p>আপনি এখনো কোন Lesson Select করেন ন</p>
+        <h1 class="text-4xl text-orange-400">একটি Lesson Select করুন।</h1>
+    </div>
+    
+
+</section>
+
+<section>
+    <!-- Open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+    <div id="modalldekabo">
+        
+    </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+</section>
+
+
+    <script src="./index.js"></script>
+    
+</body>
+</html>
